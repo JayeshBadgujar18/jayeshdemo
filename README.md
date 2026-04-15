@@ -1,3 +1,3 @@
 # jayeshdemo
 first git repo
-author: Jayesh
+author: Jayesh Badgujar
